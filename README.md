@@ -5,7 +5,7 @@ A non-destructive Persian (Farsi) text + voice mod for **Revenge of the Savage P
 - **English is 100% untouched.** This mod replaces the **`fr-CA` / `French`** language slot.
 - **Unmapped strings cleanly fall back to English.**
 - **Font:** Bundled **Vazirmatn v33.003** (`Vazirmatn-UI-SemiBold` & `Vazirmatn-UI-Regular`) with verified `GSUB`/`GPOS` shaping and BiDi RLM (`U+200F`) polish.
-- **Voice:** Powered by **[tiny-ava](https://huggingface.co/mehdi-hf/tiny-ava) (Mehdi Allahyari / OncillaAI)** — `tiny-ava v2` (`mana` voice, ID `2`, CC BY 4.0).
+- **Voice:** Powered by **Gemini 3.8 Flash TTS / Flash-Lite TTS** (`Kore` for **EKO**, `Aoede` for **Eva Pedantica**) with per-line Tehran-Persian adventure acting & vocal tags (`<gasp>`, `<laugh>`, `<sigh>`, `<short pause>`). *(Legacy `tiny-ava v2` pipeline kept as offline fallback.)*
 
 ---
 
@@ -27,7 +27,7 @@ A non-destructive Persian (Farsi) text + voice mod for **Revenge of the Savage P
 | Chapter 1 + Public/Global Subtitles | `Alta_00_GameIntro`, `Alta_01_GettingFired`, **25** `M01` + **ALL 40** `IntroV2` + **ALL 36** `Intro` + **25** Public/Global VO (`Respawn`, `Capture`, `TryExitHabitat`, `BaseEvent` incl. Gunther) — **496 total Persian strings** | `ROTSP_Persian_Ch1_P.pak` |
 | Whole-Game Glossary & Speaker Guide | `EKO`, `EVA_PEDANTICA`, `SLAPPI`, `TWEED`, `SHAMA`, `GUNTHER`, `SYSTEM_UI` | `work/glossary_and_speakers.json` |
 | Vazirmatn v33.003 Fonts | 3 fallback slots (`NotoKufiArabic-SemiBold`, `NotoNastaliqUrdu-SemiBold`, `NotoNaskhArabicUI-Regular`) | `ROTSP_Persian_Ch1_P.pak` |
-| Persian Voice Audio (`tiny-ava v2`, Mana) | **36** generated lines (Chapter 1 + Public/Global) in 24 kHz & 48 kHz mono PCM16 WAV | `work/voice_ch1_24k/`, `work/voice_ch1_48k/` |
+| Persian Voice Audio (`Gemini 3.8 TTS`, acted) | **36** lines (`175.9 s` total) with adventure acting in 24 kHz & 48 kHz mono PCM16 WAV | `voice_ch1_24k/` (`work/voice_gemini_acted_48k/`) |
 | Wwise v150 `.wem` Mapping | **36/36** lines → **71/71** exact verified `Media/French/<XX>/<ID>.wem` paths | `work/ch1_wwise_wem_map.json` |
 
 ---

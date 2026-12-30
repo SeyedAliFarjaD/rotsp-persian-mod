@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<ExternalSourcesList SchemaVersion="1" Root="C:\Users\AliFarjad\.gemini\antigravity\scratch\rotsp-persian-mod\work\voice_ch1_48k">
+<ExternalSourcesList SchemaVersion="1" Root="C:\Users\AliFarjad\.gemini\antigravity\scratch\rotsp-persian-mod\work\voice_gemini_acted_48k">
   <Source Path="VO_EKO_M01_A3E1_FirstSlitherflySpawn_01.wav" Conversion="Vorbis Quality High" Destination="924903160" />
   <Source Path="VO_EKO_M01_A3E1_FirstSlitherflySpawn_01.wav" Conversion="Vorbis Quality High" Destination="512091983" />
   <Source Path="VO_EKO_M01_A3E1_NearChest_01.wav" Conversion="Vorbis Quality High" Destination="630894592" />
