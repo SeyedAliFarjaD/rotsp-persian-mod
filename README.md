@@ -10,10 +10,10 @@ A non-destructive **100% full-game Persian text** + **acted Gemini 3.8 TTS voice
 - **Voice:** Powered by **Gemini 3.8 Flash TTS / Flash-Lite TTS** (`Kore` for **EKO**, `Aoede` for **Eva Pedantica**) with per-line Tehran-Persian adventure acting & vocal tags (`<gasp>`, `<laugh>`, `<sigh>`, `<short pause>`). *(Legacy `tiny-ava v2` pipeline kept as offline fallback.)*
 
 ## Install / Uninstall
-1. Download **`ROTSP_Persian_Ch1_Mod.zip`** from the [latest release (`v1.0.0-full-persian`)](https://github.com/SeyedAliFarjaD/rotsp-persian-mod/releases/tag/v1.0.0-full-persian).
+1. Download **`ROTSP_Persian_Full_Mod.zip`** (~10 MB) from the [latest release (`v2.0.0-full-with-voice`)](https://github.com/SeyedAliFarjaD/rotsp-persian-mod/releases/tag/v2.0.0-full-with-voice).
 2. Extract it directly into your game's `Windows\` folder so it places:
    `Towers\Content\Paks\~mods\ROTSP_Persian_Ch1_P.pak`
-3. Launch the game on a **DirectX 12**-capable GPU → **Options → Language → French** (`فارسی (Persian)`).
+3. Launch the game on a **DirectX 12**-capable GPU → **Options → Language → French** (`فارسی (Persian)`). *(No scripts, no Wwise install, no extra tools needed!)*
 4. **Uninstall:** Delete `ROTSP_Persian_Ch1_P.pak` from `Towers\Content\Paks\~mods\`. Zero original game files are modified.
 
 ## What Is Included
@@ -48,10 +48,10 @@ Because the game uses **Wwise v150 (2023.1.x)** Custom Vorbis `.wem` files:
 - **صداگذاری:** ساخته‌شده با **Gemini 3.8 Flash TTS / Flash-Lite TTS** با کارگردانی بازیگری تهرانی، حس ماجراجویی و واکنش‌های صوتی (`<gasp>`، `<laugh>`، `<sigh>`، `<short pause>`). *(اسکریپت آفلاین `tiny-ava v2` هم به‌عنوان پشتیبان نگه داشته شده است.)*
 
 ## راهنمای نصب و حذف
-1. فایل **`ROTSP_Persian_Ch1_Mod.zip`** را از [آخرین ریلیز (`v1.0.0-full-persian`)](https://github.com/SeyedAliFarjaD/rotsp-persian-mod/releases/tag/v1.0.0-full-persian) دانلود کنید.
+1. فایل **`ROTSP_Persian_Full_Mod.zip`** (~۱۰ مگابایت) را از [آخرین ریلیز (`v2.0.0-full-with-voice`)](https://github.com/SeyedAliFarjaD/rotsp-persian-mod/releases/tag/v2.0.0-full-with-voice) دانلود کنید.
 2. محتوای فایل زیپ را مستقیم داخل پوشه‌ی `Windows\` بازی اکسترکت کنید تا فایل زیر در مسیر درست قرار بگیرد:
    `Towers\Content\Paks\~mods\ROTSP_Persian_Ch1_P.pak`
-3. بازی را روی یک کارت گرافیک **دارای پشتیبانی DirectX 12** اجرا کنید و از مسیر **Options → Language → French** (`فارسی (Persian)`) زبان فارسی را فعال کنید.
+3. بازی را روی یک کارت گرافیک **دارای پشتیبانی DirectX 12** اجرا کنید و از مسیر **Options → Language → French** (`فارسی (Persian)`) زبان فارسی را فعال کنید. *(بدون نیاز به هیچ اسکریپت یا برنامه‌ی اضافی!)*
 4. **برای حذف:** فقط فایل `ROTSP_Persian_Ch1_P.pak` را از پوشه‌ی `Towers\Content\Paks\~mods\` پاک کنید. هیچ فایل اصلی بازی تغییر داده نمی‌شود.
 
 ## محتوای مود
