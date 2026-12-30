@@ -1,0 +1,96 @@
+{
+  "project": "Revenge of the Savage Planet Demo — Persian Mod (Chapter 1 Vertical Slice)",
+  "language_slot": "fr-CA / French (English untouched)",
+  "register_rules": {
+    "ui_and_objectives": "Crisp, clear, modern Persian. Short imperative verbs for buttons/objectives (e.g., «شروع بازی»، «ادامه»، «اسکن کن»).",
+    "preserve_tags": "NEVER translate or alter placeholders/tags like {0}, {scan_stuff}, {healing}, <action id=\"...\"/>, <00:00.00>, or \\r\\n.",
+    "zwnj": "Always use proper Persian half-space (ZWNJ U+200C) in verbs/plurals/compounds (می‌کند، توانایی‌ها، آفرین)."
+  },
+  "speakers": {
+    "EKO": {
+      "role": "Player's AI suit/ship companion (1,081 lines total; 238 in Chapter 1 M01)",
+      "persian_tone": "Conversational, upbeat, witty, slightly snarky, warm and expressive (محاوره‌ایِ باهوش، شوخ و صمیمی). Uses «تو» for the player.",
+      "examples": {
+        "Great Scott! You survived!": "ایول! زنده موندی! دیگه معجزه از این بزرگ‌تر نمی‌شه.",
+        "Stop shooting it!": "دیگه بهش شلیک نکن! فقط داری بدترش می‌کنی!"
+      }
+    },
+    "EVA_PEDANTICA": {
+      "role": "VP of Alta InterStellar (Intro & Getting Fired videos)",
+      "persian_tone": "Polite, polished, chillingly cheerful corporate PR (رسمیِ تبلیغاتیِ لبخندبه‌لب). Uses «شما».",
+      "examples": {
+        "Welcome, valued Alta InterGlobal employee!": "خوش آمدید، همکار گرامی آلتا اینترگلوبال!"
+      }
+    },
+    "SLAPPI": {
+      "role": "Pomposity-heavy AI entertainment/challenge host (133 lines + 45 SLAPPIBOT)",
+      "persian_tone": "Theatrical, dramatic, smugly polite formal Persian (نمایشی، باشکوه و کنایه‌آمیز)."
+    },
+    "TWEED": {
+      "role": "Martin Tweed, former Kindred CEO (55 lines)",
+      "persian_tone": "Hyper-confident, chaotic corporate bro (مغرور، پرانرژی و غیرقابل‌پیش‌بینی)."
+    },
+    "SHAMA": {
+      "role": "Shama Lama, Ding Dong Academy influencer guru (49 lines)",
+      "persian_tone": "Over-the-top hype influencer slang (بسیار پرهیجان، اینفلوئنسری و تبلیغاتی)."
+    },
+    "GUNTHER": {
+      "role": "Alta executive (18 lines)",
+      "persian_tone": "Cold, bureaucratic corporate authority (سرد، اداری و مقتدر)."
+    },
+    "SYSTEM_UI": {
+      "role": "Menus, HUD prompts, Kindex, quest logs",
+      "persian_tone": "Clean, concise, standard gaming Persian (روان و استانداردِ بازی)."
+    }
+  },
+  "glossary": {
+    "Alta Interglobal": "آلتا اینترگلوبال",
+    "Alta InterGlobal": "آلتا اینترگلوبال",
+    "Alta InterStellar": "آلتا اینترستلار",
+    "Alta": "آلتا",
+    "AltaPort": "آلتاپورت",
+    "Alta Cry-o-Pods": "کپسول‌های کرایو آلتا",
+    "Alta CryPods": "کپسول‌های کرایو آلتا",
+    "Kindred Aerospace": "کایندرد ایروسپیس",
+    "Kindred": "کایندرد",
+    "Eva Pedantica": "ایوا پدانتیکا",
+    "Martin Tweed": "مارتین توید",
+    "Tweed": "توید",
+    "EKO": "اکو",
+    "SLAPPI": "اسلپی",
+    "Shama Lama": "شاما لاما",
+    "Ding Dong Academy": "آکادمی دینگ‌دانگ",
+    "Habitat": "زیستگاه",
+    "3D Printer": "چاپگر سه‌بعدی",
+    "Printer": "چاپگر",
+    "Kindex": "کایندکس",
+    "Javelin": "جاولین",
+    "Pacifier": "آرام‌بخش",
+    "Griff and Splunker": "گریف و اسپلانکر",
+    "Zoot Jump Thrusters": "رانشگرهای پرش زوت",
+    "Spritzer": "اسپریتزر",
+    "Power Hose": "شلنگ فشار قوی",
+    "Proton Whip": "شلاق پروتونی",
+    "Whip": "شلاق",
+    "Grapple": "قلاب",
+    "Tether": "قلاب کشش",
+    "Goo": "ماده لزج",
+    "Gelatinous Blob": "توده ژلاتینی",
+    "Slitherfly": "اسلیترفلای",
+    "Slitherflies": "اسلیترفلای‌ها",
+    "Beetle": "سوسک",
+    "Alpha": "آلفا",
+    "Supply Crate": "جعبه تدارکات",
+    "Teleporter": "تله‌پورتر",
+    "Alloy": "آلیاژ",
+    "Pentaforce": "پنتافورس",
+    "Research": "پژوهش",
+    "Scan": "اسکن",
+    "Capture": "گرفتن",
+    "Stagger": "گیج کردن",
+    "Stomp": "کوبش",
+    "Trophy": "جام",
+    "Abilities Sandbox": "آزمایشگاه توانایی‌ها",
+    "Onward and Upward!": "به پیش و رو به بالا!"
+  }
+}

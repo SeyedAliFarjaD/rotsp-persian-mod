@@ -1,0 +1,894 @@
+[
+  {
+    "key": "VO_EKO_M01_A3E1_FirstSlitherflySpawn_01",
+    "speaker": "EKO",
+    "fa_text": "اون... اون تکه سنگ الان یه حشره به دنیا آورد؟",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_FirstSlitherflySpawn_01.wav",
+    "duration_sec": 2.933,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_FirstSlitherflySpawn_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\71\\Play_VO_EKO_M01_A3E1_FirstSlitherflySpawn_01_Female.bnk",
+        "source_id": 924903160,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/92/924903160.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_FirstSlitherflySpawn_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_M01_A3E1_FirstSlitherflySpawn_01_Male.bnk",
+        "source_id": 512091983,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/51/512091983.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_NearChest_01",
+    "speaker": "EKO",
+    "fa_text": "اوه، یه جعبه تدارکات دیگه! برو یه نگاهی بنداز.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_NearChest_01.wav",
+    "duration_sec": 3.381,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_NearChest_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\94\\Play_VO_EKO_M01_A3E1_NearChest_01_Female.bnk",
+        "source_id": 630894592,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/63/630894592.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_NearChest_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\28\\Play_VO_EKO_M01_A3E1_NearChest_01_Male.bnk",
+        "source_id": 930505088,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/93/930505088.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01",
+    "speaker": "EKO",
+    "fa_text": "ایول! حالا که خطر رفع شد، جعبه تدارکات باز شد!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01.wav",
+    "duration_sec": 3.851,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\58\\Play_VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01_Female.bnk",
+        "source_id": 782231181,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/78/782231181.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\30\\Play_VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01_Male.bnk",
+        "source_id": 143060641,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/14/143060641.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_SlitherflyAmbushStart_01",
+    "speaker": "EKO",
+    "fa_text": "کمینه! از این جعبه ارزشمند دفاع کن!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_SlitherflyAmbushStart_01.wav",
+    "duration_sec": 2.56,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_SlitherflyAmbushStart_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\26\\Play_VO_EKO_M01_A3E1_SlitherflyAmbushStart_01_Female.bnk",
+        "source_id": 247441185,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/24/247441185.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_SlitherflyAmbushStart_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_M01_A3E1_SlitherflyAmbushStart_01_Male.bnk",
+        "source_id": 1056691802,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1056691802.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_Wave1and2_Defeated_01",
+    "speaker": "EKO",
+    "fa_text": "وای خدای من! زنده موندی! دیگه معجزه‌ها هیچ‌وقت تموم نمی‌شن.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_Wave1and2_Defeated_01.wav",
+    "duration_sec": 4.203,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_Wave1and2_Defeated_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_M01_A3E1_Wave1and2_Defeated_01_Female.bnk",
+        "source_id": 103087581,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/103087581.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_Wave1and2_Defeated_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\17\\Play_VO_EKO_M01_A3E1_Wave1and2_Defeated_01_Male.bnk",
+        "source_id": 235704139,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/23/235704139.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_Wave2_Start_01",
+    "speaker": "EKO",
+    "fa_text": "اوه، لابد فصل تخم‌ریزیه! حس می‌کنی هوا چقدر مرطوبه؟",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_Wave2_Start_01.wav",
+    "duration_sec": 4.043,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_Wave2_Start_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\11\\Play_VO_EKO_M01_A3E1_Wave2_Start_01_Female.bnk",
+        "source_id": 777295250,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/77/777295250.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E1_Wave2_Start_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\39\\Play_VO_EKO_M01_A3E1_Wave2_Start_01_Male.bnk",
+        "source_id": 135068406,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/13/135068406.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E2_EnterZone_01",
+    "speaker": "EKO",
+    "fa_text": "اوه، یکی دیگه از اون درخت‌های گوشت‌خوار جلوتره!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E2_EnterZone_01.wav",
+    "duration_sec": 3.008,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E2_EnterZone_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\42\\Play_VO_EKO_M01_A3E2_EnterZone_01_Female.bnk",
+        "source_id": 642629735,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/64/642629735.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E2_EnterZone_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\41\\Play_VO_EKO_M01_A3E2_EnterZone_01_Male.bnk",
+        "source_id": 195365806,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/19/195365806.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E2_OpenDoor_01",
+    "speaker": "EKO",
+    "fa_text": "و... خوابید! بزن بریم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E2_OpenDoor_01.wav",
+    "duration_sec": 1.589,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E2_OpenDoor_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\34\\Play_VO_EKO_M01_A3E2_OpenDoor_01_Female.bnk",
+        "source_id": 811347707,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/81/811347707.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E2_OpenDoor_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\67\\Play_VO_EKO_M01_A3E2_OpenDoor_01_Male.bnk",
+        "source_id": 359913370,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/35/359913370.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E3_FirstSlimeSpawn_01",
+    "speaker": "EKO",
+    "fa_text": "اون... یه دسرِ چشم‌داره؟",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E3_FirstSlimeSpawn_01.wav",
+    "duration_sec": 1.675,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E3_FirstSlimeSpawn_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_A3E3_FirstSlimeSpawn_01_Female.bnk",
+        "source_id": 1055653674,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1055653674.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E3_FirstSlimeSpawn_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_A3E3_FirstSlimeSpawn_01_Male.bnk",
+        "source_id": 81186768,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/81/81186768.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E3_SlimeSplit_01",
+    "speaker": "EKO",
+    "fa_text": "دیگه بهش شلیک نکن! فقط داری بدترش می‌کنی!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E3_SlimeSplit_01.wav",
+    "duration_sec": 3.221,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E3_SlimeSplit_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_A3E3_SlimeSplit_01_Female.bnk",
+        "source_id": 824742334,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/82/824742334.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E3_SlimeSplit_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\13\\Play_VO_EKO_M01_A3E3_SlimeSplit_01_Male.bnk",
+        "source_id": 539837721,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/53/539837721.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_EnterTree_01",
+    "speaker": "EKO",
+    "fa_text": "حالا یه راهی برای بالا رفتن پیدا کنیم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_EnterTree_01.wav",
+    "duration_sec": 2.795,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_EnterTree_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_M01_A3E4_EnterTree_01_Female.bnk",
+        "source_id": 612756491,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/61/612756491.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_EnterTree_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\37\\Play_VO_EKO_M01_A3E4_EnterTree_01_Male.bnk",
+        "source_id": 285566361,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/28/285566361.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_SeeShooterPlant_01",
+    "speaker": "EKO",
+    "fa_text": "اون چیه دیگه؟ اه! تف می‌کنه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_SeeShooterPlant_01.wav",
+    "duration_sec": 1.856,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_SeeShooterPlant_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\40\\Play_VO_EKO_M01_A3E4_SeeShooterPlant_01_Female.bnk",
+        "source_id": 236717594,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/23/236717594.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_SeeShooterPlant_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_M01_A3E4_SeeShooterPlant_01_Male.bnk",
+        "source_id": 909157198,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/90/909157198.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_SeeTree_01",
+    "speaker": "EKO",
+    "fa_text": "عجب درختِ غول‌پیکریه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_SeeTree_01.wav",
+    "duration_sec": 1.952,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_SeeTree_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\23\\Play_VO_EKO_M01_A3E4_SeeTree_01_Female.bnk",
+        "source_id": 830268185,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/83/830268185.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E4_SeeTree_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\34\\Play_VO_EKO_M01_A3E4_SeeTree_01_Male.bnk",
+        "source_id": 453826430,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/45/453826430.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_HippoDefeated_01",
+    "speaker": "EKO",
+    "fa_text": "همون پایین بمون، موجود بدِ بد!... واقعاً باید روی جمله‌بندی‌هام کار کنم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_HippoDefeated_01.wav",
+    "duration_sec": 4.747,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_HippoDefeated_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\25\\Play_VO_EKO_M01_A3E5_HippoDefeated_01_Female.bnk",
+        "source_id": 794338191,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/79/794338191.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_HippoDefeated_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\23\\Play_VO_EKO_M01_A3E5_HippoDefeated_01_Male.bnk",
+        "source_id": 628689191,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/62/628689191.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_HippoReveal_01",
+    "speaker": "EKO",
+    "fa_text": "اونجاست! چقدر بزرگ و آبداره! یادت باشه قبل از گرفتن باید اول گیجش کنی!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_HippoReveal_01.wav",
+    "duration_sec": 5.685,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_HippoReveal_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\20\\Play_VO_EKO_M01_A3E5_HippoReveal_01_Female.bnk",
+        "source_id": 683680245,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/68/683680245.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_HippoReveal_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\42\\Play_VO_EKO_M01_A3E5_HippoReveal_01_Male.bnk",
+        "source_id": 960677479,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/96/960677479.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01",
+    "speaker": "EKO",
+    "fa_text": "خب، موجودی که لازم داریم همین نزدیکی‌هاست... چشمت تیز باشه و شیشه‌ی کلاهت تمیز!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01.wav",
+    "duration_sec": 5.291,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\16\\Play_VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01_Female.bnk",
+        "source_id": 820460178,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/82/820460178.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\13\\Play_VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01_Male.bnk",
+        "source_id": 163615486,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/16/163615486.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_ReachPlateau_01",
+    "speaker": "EKO",
+    "fa_text": "عجب جای قشنگیه! چه منظره‌ای! یه مرداب کوچیک و آروم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_ReachPlateau_01.wav",
+    "duration_sec": 3.904,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_ReachPlateau_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_M01_A3E5_ReachPlateau_01_Female.bnk",
+        "source_id": 55587311,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/55/55587311.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_ReachPlateau_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\41\\Play_VO_EKO_M01_A3E5_ReachPlateau_01_Male.bnk",
+        "source_id": 61177133,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/61/61177133.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_Wave1_01",
+    "speaker": "EKO",
+    "fa_text": "داره درخواست کمک می‌کنه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_Wave1_01.wav",
+    "duration_sec": 1.867,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_Wave1_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\23\\Play_VO_EKO_M01_A3E5_Wave1_01_Female.bnk",
+        "source_id": 773303787,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/77/773303787.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_Wave1_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\22\\Play_VO_EKO_M01_A3E5_Wave1_01_Male.bnk",
+        "source_id": 537060524,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/53/537060524.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_Wave2_01",
+    "speaker": "EKO",
+    "fa_text": "اون بالا! چند تا اسلیترفلای!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_Wave2_01.wav",
+    "duration_sec": 2.176,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_Wave2_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\11\\Play_VO_EKO_M01_A3E5_Wave2_01_Female.bnk",
+        "source_id": 521509061,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/52/521509061.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E5_Wave2_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_M01_A3E5_Wave2_01_Male.bnk",
+        "source_id": 206450121,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/20/206450121.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_BeetleReveal_01",
+    "speaker": "EKO",
+    "fa_text": "و می‌خوان ما را بکشن...",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_BeetleReveal_01.wav",
+    "duration_sec": 1.675,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_BeetleReveal_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_A3E9_BeetleReveal_01_Female.bnk",
+        "source_id": 67170196,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/67/67170196.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_BeetleReveal_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\34\\Play_VO_EKO_M01_A3E9_BeetleReveal_01_Male.bnk",
+        "source_id": 49601465,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/49/49601465.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_EnterCave_01",
+    "speaker": "EKO",
+    "fa_text": "مرطوب، تاریک و پر از چاله‌های اسید... خیلی دلنشینه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_EnterCave_01.wav",
+    "duration_sec": 3.584,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_EnterCave_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\42\\Play_VO_EKO_M01_A3E9_EnterCave_01_Female.bnk",
+        "source_id": 958408634,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/95/958408634.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_EnterCave_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\28\\Play_VO_EKO_M01_A3E9_EnterCave_01_Male.bnk",
+        "source_id": 910865951,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/91/910865951.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_FirstBeetle_01",
+    "speaker": "EKO",
+    "fa_text": "پوسته‌شو ببین... این دیگه چیه؟ چندشه! با شلاق بکنش!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_FirstBeetle_01.wav",
+    "duration_sec": 3.296,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_FirstBeetle_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\26\\Play_VO_EKO_M01_A3E9_FirstBeetle_01_Female.bnk",
+        "source_id": 845814849,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/84/845814849.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_A3E9_FirstBeetle_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\71\\Play_VO_EKO_M01_A3E9_FirstBeetle_01_Male.bnk",
+        "source_id": 299423149,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/29/299423149.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01",
+    "speaker": "EKO",
+    "fa_text": "۱۹ تا! ۱۹ تا سکوی قارچی! تو که داری می‌گردی، من می‌شمارم. عاشق شمردنم! ببین؟ ۱ گیاه، ۲ گیاه، ۳ گیاه...",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01.wav",
+    "duration_sec": 7.819,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\24\\Play_VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01_Female.bnk",
+        "source_id": 427194590,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/42/427194590.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\33\\Play_VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01_Male.bnk",
+        "source_id": 933879147,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/93/933879147.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_Craft_SurveyIconTagger_01",
+    "speaker": "EKO",
+    "fa_text": "واقعاً که چه اسم باکلاسی!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_Craft_SurveyIconTagger_01.wav",
+    "duration_sec": 1.941,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_Craft_SurveyIconTagger_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_Craft_SurveyIconTagger_01_Female.bnk",
+        "source_id": 745936168,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/74/745936168.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_Craft_SurveyIconTagger_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\39\\Play_VO_EKO_Craft_SurveyIconTagger_01_Male.bnk",
+        "source_id": 368774990,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/36/368774990.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_Creature_AlphaPufferExploding_01",
+    "speaker": "EKO",
+    "fa_text": "سه... دو... یک... بوم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_Creature_AlphaPufferExploding_01.wav",
+    "duration_sec": 1.44,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_Creature_AlphaPufferExploding_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\26\\Play_VO_EKO_Creature_AlphaPufferExploding_01_Female.bnk",
+        "source_id": 753591115,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/75/753591115.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_Creature_AlphaPufferExploding_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\20\\Play_VO_EKO_Creature_AlphaPufferExploding_01_Male.bnk",
+        "source_id": 19175335,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/19/19175335.wem"
+      }
+    ]
+  },
+  {
+    "key": "SUB_ADVERT_Alta_00_GameIntro_Opening",
+    "speaker": "EVA_PEDANTICA",
+    "fa_text": "سلام! نام من ایوا پدانتیکا است، معاون بخش تازه‌ای از بزرگ‌ترین شرکت جهان: آلتا اینترگلوبال! به پیش و رو به بالا!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\SUB_ADVERT_Alta_00_GameIntro_Opening.wav",
+    "duration_sec": 8.555,
+    "matched_targets": [
+      {
+        "event_name": "Play_Alta_00_GameIntro",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\77\\Play_Alta_00_GameIntro.bnk",
+        "source_id": 734232937,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/73/734232937.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_PlayerRespawnAfterDeath_02",
+    "speaker": "EKO",
+    "fa_text": "خب، حتماً حس خیلی ناخوشایندی داشته.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_PlayerRespawnAfterDeath_02.wav",
+    "duration_sec": 2.816,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_PlayerRespawnAfterDeath_02_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_PlayerRespawnAfterDeath_02_Female.bnk",
+        "source_id": 158383175,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/15/158383175.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_PlayerRespawnAfterDeath_02_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\12\\Play_VO_EKO_PlayerRespawnAfterDeath_02_Male.bnk",
+        "source_id": 1020747323,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1020747323.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_PlayerRespawnAfterDeath_03",
+    "speaker": "EKO",
+    "fa_text": "و... برگشتیم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_PlayerRespawnAfterDeath_03.wav",
+    "duration_sec": 1.184,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_PlayerRespawnAfterDeath_03_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\12\\Play_VO_EKO_PlayerRespawnAfterDeath_03_Female.bnk",
+        "source_id": 443970492,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/44/443970492.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_PlayerRespawnAfterDeath_03_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\10\\Play_VO_EKO_PlayerRespawnAfterDeath_03_Male.bnk",
+        "source_id": 711940191,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/71/711940191.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_01",
+    "speaker": "EKO",
+    "fa_text": "و... مستقیم رفت سمت پایگاه! دیگه صبرم تموم شده مثل یه پینیاتای تپل بازش کنم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_01.wav",
+    "duration_sec": 5.504,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\35\\Play_VO_EKO_CaptureCreature_Generic_01_Female.bnk",
+        "source_id": 309710365,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/30/309710365.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\30\\Play_VO_EKO_CaptureCreature_Generic_01_Male.bnk",
+        "source_id": 180797405,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/18/180797405.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_02",
+    "speaker": "EKO",
+    "fa_text": "آفرین! عجب نمونه‌ی خوبی.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_02.wav",
+    "duration_sec": 2.165,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_02_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\31\\Play_VO_EKO_CaptureCreature_Generic_02_Female.bnk",
+        "source_id": 542677665,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/54/542677665.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_02_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\38\\Play_VO_EKO_CaptureCreature_Generic_02_Male.bnk",
+        "source_id": 297569458,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/29/297569458.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_03",
+    "speaker": "EKO",
+    "fa_text": "امروز نه، هیولا!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_03.wav",
+    "duration_sec": 1.269,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_03_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\75\\Play_VO_EKO_CaptureCreature_Generic_03_Female.bnk",
+        "source_id": 166394307,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/16/166394307.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_03_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_CaptureCreature_Generic_03_Male.bnk",
+        "source_id": 485098049,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/48/485098049.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_04",
+    "speaker": "EKO",
+    "fa_text": "بوم! مستقیم رفت خونه.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_04.wav",
+    "duration_sec": 1.76,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_04_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_CaptureCreature_Generic_04_Female.bnk",
+        "source_id": 1015133157,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1015133157.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_04_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_CaptureCreature_Generic_04_Male.bnk",
+        "source_id": 813521428,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/81/813521428.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_05",
+    "speaker": "EKO",
+    "fa_text": "گرفتمش!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_05.wav",
+    "duration_sec": 0.789,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_05_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\24\\Play_VO_EKO_CaptureCreature_Generic_05_Female.bnk",
+        "source_id": 282780789,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/28/282780789.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_CaptureCreature_Generic_05_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\10\\Play_VO_EKO_CaptureCreature_Generic_05_Male.bnk",
+        "source_id": 76614049,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/76/76614049.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03",
+    "speaker": "EKO",
+    "fa_text": "یه ویدیو هست که اول باید ببینیش!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03.wav",
+    "duration_sec": 2.272,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03_Female.bnk",
+        "source_id": 50576429,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/50/50576429.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\23\\Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03_Male.bnk",
+        "source_id": 211966831,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/21/211966831.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02",
+    "speaker": "EKO",
+    "fa_text": "نه! نمی‌تونم بذارم بری. باید اون ویدیو را ببینیم... یا حداقل شروعش کنی و ردش کنی.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02.wav",
+    "duration_sec": 5.611,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\39\\Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02_Female.bnk",
+        "source_id": 364808334,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/36/364808334.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\14\\Play_VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02_Male.bnk",
+        "source_id": 570742567,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/57/570742567.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01",
+    "speaker": "EKO",
+    "fa_text": "خب، فکر کنم آخرینش هم رفت. همه‌چیز دوباره برق می‌زنه... یا حداقل به کثیفی قبل نیست.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01.wav",
+    "duration_sec": 6.368,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\41\\Play_VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01_Female.bnk",
+        "source_id": 428221123,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/42/428221123.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\11\\Play_VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01_Male.bnk",
+        "source_id": 1015475250,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1015475250.wem"
+      }
+    ]
+  }
+]

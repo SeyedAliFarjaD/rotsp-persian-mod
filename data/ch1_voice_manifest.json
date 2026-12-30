@@ -1,0 +1,362 @@
+[
+  {
+    "key": "VO_EKO_M01_A3E1_FirstSlitherflySpawn_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اون... اون تکه سنگ الان یه حشره به دنیا آورد؟",
+    "duration_sec": 2.933,
+    "peak_raw": 0.2217,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_FirstSlitherflySpawn_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_FirstSlitherflySpawn_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_NearChest_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اوه، یه جعبه تدارکات دیگه! برو یه نگاهی بنداز.",
+    "duration_sec": 3.381,
+    "peak_raw": 0.2519,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_NearChest_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_NearChest_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "ایول! حالا که خطر رفع شد، جعبه تدارکات باز شد!",
+    "duration_sec": 3.851,
+    "peak_raw": 0.3434,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_SlitherflyAmbushComplete_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_SlitherflyAmbushStart_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "کمینه! از این جعبه ارزشمند دفاع کن!",
+    "duration_sec": 2.56,
+    "peak_raw": 0.1969,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_SlitherflyAmbushStart_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_SlitherflyAmbushStart_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_Wave1and2_Defeated_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "وای خدای من! زنده موندی! دیگه معجزه‌ها هیچ‌وقت تموم نمی‌شن.",
+    "duration_sec": 4.203,
+    "peak_raw": 0.3235,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_Wave1and2_Defeated_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_Wave1and2_Defeated_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E1_Wave2_Start_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اوه، لابد فصل تخم‌ریزیه! حس می‌کنی هوا چقدر مرطوبه؟",
+    "duration_sec": 4.043,
+    "peak_raw": 0.345,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E1_Wave2_Start_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E1_Wave2_Start_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E2_EnterZone_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اوه، یکی دیگه از اون درخت‌های گوشت‌خوار جلوتره!",
+    "duration_sec": 3.008,
+    "peak_raw": 0.3102,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E2_EnterZone_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E2_EnterZone_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E2_OpenDoor_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "و... خوابید! بزن بریم!",
+    "duration_sec": 1.589,
+    "peak_raw": 0.3173,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E2_OpenDoor_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E2_OpenDoor_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E3_FirstSlimeSpawn_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اون... یه دسرِ چشم‌داره؟",
+    "duration_sec": 1.675,
+    "peak_raw": 0.2407,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E3_FirstSlimeSpawn_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E3_FirstSlimeSpawn_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E3_SlimeSplit_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "دیگه بهش شلیک نکن! فقط داری بدترش می‌کنی!",
+    "duration_sec": 3.221,
+    "peak_raw": 0.25,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E3_SlimeSplit_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E3_SlimeSplit_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_EnterTree_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "حالا یه راهی برای بالا رفتن پیدا کنیم!",
+    "duration_sec": 2.795,
+    "peak_raw": 0.3502,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E4_EnterTree_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_EnterTree_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_SeeShooterPlant_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اون چیه دیگه؟ اه! تف می‌کنه!",
+    "duration_sec": 1.856,
+    "peak_raw": 0.2712,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E4_SeeShooterPlant_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_SeeShooterPlant_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E4_SeeTree_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "عجب درختِ غول‌پیکریه!",
+    "duration_sec": 1.952,
+    "peak_raw": 0.2153,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E4_SeeTree_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E4_SeeTree_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_HippoDefeated_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "همون پایین بمون، موجود بدِ بد!... واقعاً باید روی جمله‌بندی‌هام کار کنم.",
+    "duration_sec": 4.747,
+    "peak_raw": 0.2456,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_HippoDefeated_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_HippoDefeated_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_HippoReveal_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اونجاست! چقدر بزرگ و آبداره! یادت باشه قبل از گرفتن باید اول گیجش کنی!",
+    "duration_sec": 5.685,
+    "peak_raw": 0.4998,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_HippoReveal_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_HippoReveal_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "خب، موجودی که لازم داریم همین نزدیکی‌هاست... چشمت تیز باشه و شیشه‌ی کلاهت تمیز!",
+    "duration_sec": 5.291,
+    "peak_raw": 0.3395,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_ReachPlateau2_QuestStarted_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_ReachPlateau_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "عجب جای قشنگیه! چه منظره‌ای! یه مرداب کوچیک و آروم.",
+    "duration_sec": 3.904,
+    "peak_raw": 0.2256,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_ReachPlateau_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_ReachPlateau_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_Wave1_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "داره درخواست کمک می‌کنه!",
+    "duration_sec": 1.867,
+    "peak_raw": 0.2518,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_Wave1_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_Wave1_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E5_Wave2_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "اون بالا! چند تا اسلیترفلای!",
+    "duration_sec": 2.176,
+    "peak_raw": 0.3795,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E5_Wave2_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E5_Wave2_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_BeetleReveal_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "و می‌خوان ما را بکشن...",
+    "duration_sec": 1.675,
+    "peak_raw": 0.2204,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E9_BeetleReveal_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_BeetleReveal_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_EnterCave_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "مرطوب، تاریک و پر از چاله‌های اسید... خیلی دلنشینه!",
+    "duration_sec": 3.584,
+    "peak_raw": 0.1911,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E9_EnterCave_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_EnterCave_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_A3E9_FirstBeetle_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "پوسته‌شو ببین... این دیگه چیه؟ چندشه! با شلاق بکنش!",
+    "duration_sec": 3.296,
+    "peak_raw": 0.2913,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_A3E9_FirstBeetle_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_A3E9_FirstBeetle_01.wav"
+  },
+  {
+    "key": "VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "۱۹ تا! ۱۹ تا سکوی قارچی! تو که داری می‌گردی، من می‌شمارم. عاشق شمردنم! ببین؟ ۱ گیاه، ۲ گیاه، ۳ گیاه...",
+    "duration_sec": 7.819,
+    "peak_raw": 0.3131,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_M01_Explore_LandOnMushroomPlatformAboveSwamp_01.wav"
+  },
+  {
+    "key": "VO_EKO_Craft_SurveyIconTagger_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "واقعاً که چه اسم باکلاسی!",
+    "duration_sec": 1.941,
+    "peak_raw": 0.2969,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_Craft_SurveyIconTagger_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_Craft_SurveyIconTagger_01.wav"
+  },
+  {
+    "key": "VO_EKO_Creature_AlphaPufferExploding_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "سه... دو... یک... بوم!",
+    "duration_sec": 1.44,
+    "peak_raw": 0.3316,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_Creature_AlphaPufferExploding_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_Creature_AlphaPufferExploding_01.wav"
+  },
+  {
+    "key": "SUB_ADVERT_Alta_00_GameIntro_Opening",
+    "speaker": "EVA_PEDANTICA",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "سلام! نام من ایوا پدانتیکا است، معاون بخش تازه‌ای از بزرگ‌ترین شرکت جهان: آلتا اینترگلوبال! به پیش و رو به بالا!",
+    "duration_sec": 8.555,
+    "peak_raw": 0.374,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\SUB_ADVERT_Alta_00_GameIntro_Opening.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\SUB_ADVERT_Alta_00_GameIntro_Opening.wav"
+  },
+  {
+    "key": "VO_EKO_PlayerRespawnAfterDeath_02",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "خب، حتماً حس خیلی ناخوشایندی داشته.",
+    "duration_sec": 2.816,
+    "peak_raw": 0.3117,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_PlayerRespawnAfterDeath_02.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_PlayerRespawnAfterDeath_02.wav"
+  },
+  {
+    "key": "VO_EKO_PlayerRespawnAfterDeath_03",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "و... برگشتیم!",
+    "duration_sec": 1.184,
+    "peak_raw": 0.2681,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_PlayerRespawnAfterDeath_03.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_PlayerRespawnAfterDeath_03.wav"
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "و... مستقیم رفت سمت پایگاه! دیگه صبرم تموم شده مثل یه پینیاتای تپل بازش کنم!",
+    "duration_sec": 5.504,
+    "peak_raw": 0.2489,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_CaptureCreature_Generic_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_01.wav"
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_02",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "آفرین! عجب نمونه‌ی خوبی.",
+    "duration_sec": 2.165,
+    "peak_raw": 0.2475,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_CaptureCreature_Generic_02.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_02.wav"
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_03",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "امروز نه، هیولا!",
+    "duration_sec": 1.269,
+    "peak_raw": 0.2203,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_CaptureCreature_Generic_03.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_03.wav"
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_04",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "بوم! مستقیم رفت خونه.",
+    "duration_sec": 1.76,
+    "peak_raw": 0.2263,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_CaptureCreature_Generic_04.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_04.wav"
+  },
+  {
+    "key": "VO_EKO_CaptureCreature_Generic_05",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "گرفتمش!",
+    "duration_sec": 0.789,
+    "peak_raw": 0.3476,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_CaptureCreature_Generic_05.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_CaptureCreature_Generic_05.wav"
+  },
+  {
+    "key": "VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "یه ویدیو هست که اول باید ببینیش!",
+    "duration_sec": 2.272,
+    "peak_raw": 0.2206,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_03.wav"
+  },
+  {
+    "key": "VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "نه! نمی‌تونم بذارم بری. باید اون ویدیو را ببینیم... یا حداقل شروعش کنی و ردش کنی.",
+    "duration_sec": 5.611,
+    "peak_raw": 0.1962,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_TryExitHabitat_NeedToWatchVideo_Generic_02.wav"
+  },
+  {
+    "key": "VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01",
+    "speaker": "EKO",
+    "voice": "tiny-ava-v2 / mana (id=2)",
+    "fa_text": "خب، فکر کنم آخرینش هم رفت. همه‌چیز دوباره برق می‌زنه... یا حداقل به کثیفی قبل نیست.",
+    "duration_sec": 6.368,
+    "peak_raw": 0.4011,
+    "wav_24k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_24k\\VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01.wav",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_ch1_48k\\VO_EKO_BaseEvent_VerminInfestation_ClearedAllVermin_01.wav"
+  }
+]
