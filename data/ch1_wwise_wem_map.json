@@ -890,5 +890,755 @@
         "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1015475250.wem"
       }
     ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01",
+    "speaker": "EKO",
+    "fa_text": "اوه چه بامزه‌ست! اسکنش کن! از چی ساخته شده؟ گوشت؟ قارچ؟ سیلیکون؟",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01.wav",
+    "duration_sec": 8.94,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\24\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01_Female.bnk",
+        "source_id": 423553504,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/42/423553504.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\16\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ApproachFirstCreatures_01_Male.bnk",
+        "source_id": 412575591,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/41/412575591.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01",
+    "speaker": "EKO",
+    "fa_text": "ببینیم اون تو چی برای چاپ کردن داریم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01.wav",
+    "duration_sec": 2.3,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\18\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01_Female.bnk",
+        "source_id": 146687165,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/14/146687165.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\13\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_BrowserPrinterMenu_01_Male.bnk",
+        "source_id": 822225893,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/82/822225893.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01",
+    "speaker": "EKO",
+    "fa_text": "خب دیگه کافیه! برگرد پیش چاپگر و دست به کار شو.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01.wav",
+    "duration_sec": 4.01,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\17\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01_Female.bnk",
+        "source_id": 783399048,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/78/783399048.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\25\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_EnoughCarbon_01_Male.bnk",
+        "source_id": 350232056,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/35/350232056.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01",
+    "speaker": "EKO",
+    "fa_text": "حالا دیگه باید بتونیم از اون صخره‌ها رد بشیم و دنبال زیستگاهمون بگردیم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01.wav",
+    "duration_sec": 4.41,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\43\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01_Female.bnk",
+        "source_id": 915666780,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/91/915666780.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ExitMenuAfterCraftingDoubleJump_01_Male.bnk",
+        "source_id": 213911781,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/21/213911781.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01",
+    "speaker": "EKO",
+    "fa_text": "یادت باشه، یک مهاجر باسواد یعنی یک مهاجر موفق! یکی از بخش‌های اصلی مأموریتمون ثبت این اکوسیستم بیگانه توی پایگاه داده کایندکسه. پس اسکنرت را روشن کن و یه موجود، یه گیاه عجیب، یا هر چیز جالبی را اسکن کن!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01.wav",
+    "duration_sec": 17.7,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\25\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01_Female.bnk",
+        "source_id": 254228052,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/25/254228052.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\35\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_IntroScanEverything_01_Male.bnk",
+        "source_id": 536473619,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/53/536473619.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01",
+    "speaker": "EKO",
+    "fa_text": "خب این اطراف نویدبخش به نظر می‌رسه. بریم یکم آشغال اسکن کنیم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01.wav",
+    "duration_sec": 4.97,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01_Female.bnk",
+        "source_id": 98781013,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/98/98781013.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\40\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_InvestigateWreackage_01_Male.bnk",
+        "source_id": 880800644,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/88/880800644.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01",
+    "speaker": "EKO",
+    "fa_text": "آره، خودشه! رانشگرهای پرش همون چیزیه که لازم داریم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01.wav",
+    "duration_sec": 4.69,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\12\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01_Female.bnk",
+        "source_id": 554627804,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/55/554627804.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\29\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_01_Male.bnk",
+        "source_id": 320261982,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/32/320261982.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01",
+    "speaker": "EKO",
+    "fa_text": "رانشگرهای پرش، عالیه! چی از یک پرش بهتره؟ دو تا پرش! حقیقت همینه.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01.wav",
+    "duration_sec": 6.31,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\31\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01_Female.bnk",
+        "source_id": 593054128,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/59/593054128.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\24\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade1_BeforeBlocker_01_Male.bnk",
+        "source_id": 573958915,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/57/573958915.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01",
+    "speaker": "EKO",
+    "fa_text": "ببینم! همین الان هم همه‌ی مواد لازم را داری! عجب آدم منظم و آماده‌ای هستی. بزن اون دکمه‌ی چاپ را!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01.wav",
+    "duration_sec": 8.01,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\13\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01_Female.bnk",
+        "source_id": 286501723,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/28/286501723.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\41\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_HaveResources_01_Male.bnk",
+        "source_id": 895925188,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/89/895925188.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01",
+    "speaker": "EKO",
+    "fa_text": "اوه، ولی برای چاپ این یکی باید یکم منابع پایه جمع کنیم... که البته کاری نداره. بریم یکم سر به سر حیات وحش اطراف بذاریم.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01.wav",
+    "duration_sec": 8.51,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\72\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01_Female.bnk",
+        "source_id": 389608420,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/38/389608420.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_MenuHoverUpgrade2_NeedResources_01_Male.bnk",
+        "source_id": 873533876,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/87/873533876.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01",
+    "speaker": "EKO",
+    "fa_text": "آخ، جنگل! چه باصفا! اونم این‌قدر نزدیک ساحل. حالا اون زیستگاه کجاست...",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01.wav",
+    "duration_sec": 8.72,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\21\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01_Female.bnk",
+        "source_id": 774095869,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/77/774095869.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\10\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_PassedBlocker_01_Male.bnk",
+        "source_id": 630489074,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/63/630489074.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01",
+    "speaker": "EKO",
+    "fa_text": "اوه بالاخره یه مانع کوچولو! یه صخره‌ی ریز! حیف که حتی همین هم فعلاً برای بدن ضعیف و گوشتیت زیادی سخته.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01.wav",
+    "duration_sec": 9.52,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01_Female.bnk",
+        "source_id": 293129551,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/29/293129551.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\34\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker1_01_Male.bnk",
+        "source_id": 106324866,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/106324866.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01",
+    "speaker": "EKO",
+    "fa_text": "فکر کنم اون چاپگر سه‌بعدی که توی ساحل پیدا کردی بذاره تجهیزاتت را ارتقا بدم... برو یه نگاهی بنداز. منوها را بگرد و یه نقشه بریز.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01.wav",
+    "duration_sec": 9.64,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\26\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01_Female.bnk",
+        "source_id": 547129324,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/54/547129324.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\29\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterScanPrinter_01_Male.bnk",
+        "source_id": 243973380,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/24/243973380.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01",
+    "speaker": "EKO",
+    "fa_text": "خب، یادته توی منوی چاپگر سه‌بعدی ساحل اون رانشگرهای پرش را دیدی؟ لازمشون داریم. برو بسازشون.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01.wav",
+    "duration_sec": 8.59,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\35\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01_Female.bnk",
+        "source_id": 384213790,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/38/384213790.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\16\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_AfterSeenUpgrade_01_Male.bnk",
+        "source_id": 163869457,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/16/163869457.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01",
+    "speaker": "EKO",
+    "fa_text": "شاید بهتر باشه توی لاشه اون عقب دنبال یه چیز به دردبخور بگردیم، مثل نردبون یا یه همچین چیزی. برو همه‌شو اسکن کن.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01.wav",
+    "duration_sec": 9.72,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\19\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01_Female.bnk",
+        "source_id": 603564419,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/60/603564419.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\29\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker2_BeforeScanPrinter_01_Male.bnk",
+        "source_id": 919379654,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/91/919379654.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01",
+    "speaker": "EKO",
+    "fa_text": "بهت ایمان دارم! بپر! بپر!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01.wav",
+    "duration_sec": 3.06,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\47\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01_Female.bnk",
+        "source_id": 385409626,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/38/385409626.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\41\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ReachBlocker_UpgradeCrafted_01_Male.bnk",
+        "source_id": 196034227,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/19/196034227.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01",
+    "speaker": "EKO",
+    "fa_text": "راستی، من همه‌ی این اطلاعات را دارم به پایگاه داده کایندکس اضافه می‌کنم. هر وقت خواستی کشفیاتت را ببین.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01.wav",
+    "duration_sec": 7.25,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\15\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01_Female.bnk",
+        "source_id": 437853012,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/43/437853012.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\36\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstCreature_01_Male.bnk",
+        "source_id": 484251088,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/48/484251088.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01",
+    "speaker": "EKO",
+    "fa_text": "یادت نره هر چی سر راهت دیدی اسکن کنی. مطمئنم جلوتر حسابی به کارمون میاد. نپرس از کجا می‌دونم!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01.wav",
+    "duration_sec": 7.95,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\12\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01_Female.bnk",
+        "source_id": 330210406,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/33/330210406.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\37\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlantAndCreature_01_Male.bnk",
+        "source_id": 32195778,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/32/32195778.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01",
+    "speaker": "EKO",
+    "fa_text": "فوق‌العاده! این اولین گیاه بیگانه‌ی ماست که تحلیل، نمونه‌برداری و توی کایندکس ثبت شد. یادت باشه، دانش یعنی قدرت!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01.wav",
+    "duration_sec": 10.99,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\40\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01_Female.bnk",
+        "source_id": 842130601,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/84/842130601.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\31\\Play_VO_EKO_M01_IntroV2_DoubleJumpBlocker_ScannedFirstPlant_01_Male.bnk",
+        "source_id": 373914667,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/37/373914667.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01",
+    "speaker": "EKO",
+    "fa_text": "باز هم کریستال؛ ولی این بار راهمون را بسته. هیچ‌چیز نیست که یه تیر پلاسما حلش نکنه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01.wav",
+    "duration_sec": 7.02,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\33\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01_Female.bnk",
+        "source_id": 1007066380,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1007066380.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\20\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScanAndWeapon_01_Male.bnk",
+        "source_id": 415557672,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/41/415557672.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01",
+    "speaker": "EKO",
+    "fa_text": "باز هم کریستال؛ ولی این بار راهمون را بسته. یه راهی برای نابود کردنشون لازم داری.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01.wav",
+    "duration_sec": 6.43,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\35\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01_Female.bnk",
+        "source_id": 264021818,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/26/264021818.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\24\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_AfterScan_01_Male.bnk",
+        "source_id": 943724997,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/94/943724997.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01",
+    "speaker": "EKO",
+    "fa_text": "کریستال! راهمون را بسته. هر وقت شک داشتی، اسکنش کن!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01.wav",
+    "duration_sec": 4.64,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\28\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01_Female.bnk",
+        "source_id": 745604404,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/74/745604404.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\36\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachBlocker_BeforeScan_01_Male.bnk",
+        "source_id": 1014079003,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1014079003.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01",
+    "speaker": "EKO",
+    "fa_text": "اوه، اون گیاهِ نسبتاً آشنا را با میوه‌ی نارنجی اون‌طرف می‌بینی؟ سنسورهام می‌گن خاصیت درمانی داره! برو بزن بهش!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01.wav",
+    "duration_sec": 8.8,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\33\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01_Female.bnk",
+        "source_id": 893401410,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/89/893401410.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\16\\Play_VO_EKO_M01_IntroV2_GunBlocker_ApproachHealthPlant_01_Male.bnk",
+        "source_id": 55164422,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/55/55164422.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01",
+    "speaker": "EKO",
+    "fa_text": "دارم می‌بینم چی کار می‌کنی! بدون تفنگ، آره؟ فکر نکنم جواب بده، ولی خب اختیار با خودته! اگه انجامش بدی حتماً می‌ره توی یوتیوب.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01.wav",
+    "duration_sec": 11.05,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\13\\Play_VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01_Female.bnk",
+        "source_id": 874272407,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/87/874272407.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\27\\Play_VO_EKO_M01_IntroV2_GunBlocker_BypassedBlockerWithoutGun_01_Male.bnk",
+        "source_id": 766000580,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/76/766000580.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01",
+    "speaker": "EKO",
+    "fa_text": "بالاخره! الان دیگه باید بتونی راهت را به جلو باز کنی.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01.wav",
+    "duration_sec": 3.57,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\18\\Play_VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01_Female.bnk",
+        "source_id": 201228750,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/20/201228750.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\70\\Play_VO_EKO_M01_IntroV2_GunBlocker_ExitMenuAfterCraftingWeapon_01_Male.bnk",
+        "source_id": 92611742,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/92/92611742.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01",
+    "speaker": "EKO",
+    "fa_text": "هر چقدر هم بدم بیاد اعتراف کنم، به نظر می‌رسه وقتش رسیده یه سلاح بسازی... آخرش همیشه می‌رسیم همین‌جا.",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01.wav",
+    "duration_sec": 8.31,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\21\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01_Female.bnk",
+        "source_id": 640549851,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/64/640549851.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\42\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon1_01_Male.bnk",
+        "source_id": 829004315,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/82/829004315.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01",
+    "speaker": "EKO",
+    "fa_text": "و از شانس خوبت، همین الان هم از اون رگه‌های معدنی آلومینیوم کافی جمع کردی! پس معطل نکن و یک سلاح خوشگل، غیرقابل‌ردیابی و فقط برای دفاع شخصی چاپ کن!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01.wav",
+    "duration_sec": 14.17,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\69\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01_Female.bnk",
+        "source_id": 273622710,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/27/273622710.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\35\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_HaveResources_01_Male.bnk",
+        "source_id": 618996648,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/61/618996648.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01",
+    "speaker": "EKO",
+    "fa_text": "ولی اول به یکم آلومینیوم نیاز داری. دارم چند تا رگه‌ی معدنی خوب این نزدیکی‌ها تشخیص می‌دم. محیط را بگرد!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01.wav",
+    "duration_sec": 8.47,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\25\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01_Female.bnk",
+        "source_id": 693876335,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/69/693876335.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\11\\Play_VO_EKO_M01_IntroV2_GunBlocker_NeedToCraftWeapon2_NeedResources_01_Male.bnk",
+        "source_id": 1021050849,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/10/1021050849.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01",
+    "speaker": "EKO",
+    "fa_text": "پیشرفت! حالا چی... خب، دارم گونه‌های جدیدی توی منطقه‌ی بعدی تشخیص می‌دم که بعضی‌هاشون قلمروطلب‌ترن. یادت باشه توی دستورالعمل‌های آلتا هیچ‌چیز جلوی شکارت را نمی‌گیره؛ یا فرار ازشون. یا حتی خوردنشون!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01.wav",
+    "duration_sec": 19.89,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\74\\Play_VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01_Female.bnk",
+        "source_id": 283376550,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/28/283376550.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\40\\Play_VO_EKO_M01_IntroV2_GunBlocker_PassedBlocker_01_Male.bnk",
+        "source_id": 450588377,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/45/450588377.wem"
+      }
+    ]
+  },
+  {
+    "key": "VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01",
+    "speaker": "EKO",
+    "fa_text": "وقت بنگ بنگ و تیراندازیه!",
+    "wav_48k": "C:\\Users\\AliFarjad\\.gemini\\antigravity\\scratch\\rotsp-persian-mod\\work\\voice_gemini_acted_48k\\VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01.wav",
+    "duration_sec": 2.35,
+    "matched_targets": [
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01_Female",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\10\\Play_VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01_Female.bnk",
+        "source_id": 13099576,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/13/13099576.wem"
+      },
+      {
+        "event_name": "Play_VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01_Male",
+        "bnk_file": "Towers\\Content\\WWiseAudio\\Event\\French\\61\\Play_VO_EKO_M01_IntroV2_GunBlocker_ReachBlockerAfterCraftingWeapon_01_Male.bnk",
+        "source_id": 942407293,
+        "stream_type": 1,
+        "plugin_id": 262145,
+        "target_wem_path": "Towers/Content/WWiseAudio/Media/French/94/942407293.wem"
+      }
+    ]
   }
 ]
