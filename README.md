@@ -22,9 +22,7 @@ A non-destructive Persian (Farsi) text + voice mod for **Revenge of the Savage P
 
 | Component | Count / Status | Location |
 |---|---|---|
-| Core UI, Global Menus & Options | Included (`GlobalMenusStringTable`, `UI/OptionsMenu`, `DialogButtons`, `OfficialDemoStringTable`) | `ROTSP_Persian_Ch1_P.pak` |
-| Chapter 1 Quests & Tutorials | All `Q100_FindYourHabitat` (7), `Q100_StringTable` (32), `QUEST_100_Substates` (69) | `ROTSP_Persian_Ch1_P.pak` |
-| Full-Game Subtitles (`DTB_VoiceOver_ScriptLines_Subtitles`) | **1,416 / 1,417** lines (ALL speakers: `EKO`, `SLAPPI`, `SLAPPIBOT`, `TWEED`, `SHAMA`, `GUNTHER`, `SUB_ADVERT_*`) — **1,784 total Persian strings** | `ROTSP_Persian_Ch1_P.pak` |
+| **Full Game Text (`Game.locres`)** | **7,391 Persian strings** — **1,416/1,417** subtitles + **5,607/5,621** UI, Menus, Options, Kindex, Quests, Upgrades, Build Mode, Creatures, Loots & Achievements (*only credits/`PLACEHOLDER`/`DoNotTranslate`/numbers kept intact*) | `ROTSP_Persian_Ch1_P.pak` |
 | Whole-Game Glossary & Speaker Guide | `EKO`, `EVA_PEDANTICA`, `SLAPPI`, `TWEED`, `SHAMA`, `GUNTHER`, `SYSTEM_UI` | `work/glossary_and_speakers.json` |
 | Vazirmatn v33.003 Fonts | 3 fallback slots (`NotoKufiArabic-SemiBold`, `NotoNastaliqUrdu-SemiBold`, `NotoNaskhArabicUI-Regular`) | `ROTSP_Persian_Ch1_P.pak` |
 | Persian Voice Audio (`Gemini 3.8 TTS`, acted) | **66** lines (Chapter 1 + Public/Global + 30 `IntroV2`) with adventure acting in 24 kHz & 48 kHz mono PCM16 WAV | `voice_ch1_24k/` (`work/voice_gemini_acted_48k/`) |
